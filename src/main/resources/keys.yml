@@ -1,0 +1,57 @@
+# keys.yml - Definiciones de llaves. Cada crate usa la llave indicada en su campo "key".
+# En el lore puedes usar %crate% (nombre de la crate asociada).
+keys:
+  comun:
+    name: "<gradient:#3AA8FF:#BDEBFF>&lLlave SQUACKS COMÚN</gradient>"
+    material: TRIPWIRE_HOOK
+    glow: true
+    lore:
+      - "&7Abre la crate %crate%"
+      - ""
+      - "&fHaz clic derecho sobre la crate"
+      - "&8SQUACKS STUDIO"
+  elite:
+    name: "<gradient:#00C6FF:#0072FF>&lLlave SQUACKS ÉLITE</gradient>"
+    material: TRIPWIRE_HOOK
+    glow: true
+    lore:
+      - "&7Abre la crate %crate%"
+      - ""
+      - "&fHaz clic derecho sobre la crate"
+      - "&8SQUACKS STUDIO"
+  legendaria:
+    name: "<gradient:#FFD700:#FFF3B0>&lLlave SQUACKS LEGENDARIA</gradient>"
+    material: TRIPWIRE_HOOK
+    glow: true
+    lore:
+      - "&7Abre la crate %crate%"
+      - ""
+      - "&fHaz clic derecho sobre la crate"
+      - "&8SQUACKS STUDIO"
+  mitica:
+    name: "<gradient:#FF3B6B:#B455FF>&lLlave SQUACKS MÍTICA</gradient>"
+    material: NETHER_STAR
+    glow: true
+    lore:
+      - "&7Abre la crate %crate%"
+      - ""
+      - "&fHaz clic derecho sobre la crate"
+      - "&8SQUACKS STUDIO"
+  evento:
+    name: "<gradient:#7B2FF7:#F107A3>&lLlave SQUACKS EVENTO</gradient>"
+    material: TRIPWIRE_HOOK
+    glow: true
+    lore:
+      - "&7Abre la crate %crate%"
+      - ""
+      - "&fHaz clic derecho sobre la crate"
+      - "&8SQUACKS STUDIO"
+  navidad:
+    name: "<gradient:#FF4D4D:#FFFFFF>&lLlave SQUACKS NAVIDAD</gradient>"
+    material: TRIPWIRE_HOOK
+    glow: true
+    lore:
+      - "&7Abre la crate %crate%"
+      - ""
+      - "&fHaz clic derecho sobre la crate"
+      - "&8SQUACKS STUDIO"

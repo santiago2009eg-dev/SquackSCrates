@@ -1,0 +1,16 @@
+# holograms.yml - Hologramas de las crates (editables desde /sq menu).
+# Placeholders: %name% %stars% %rarity% %key% (llaves necesarias) %rewards% (numero de recompensas)
+# La linea con %keys% se muestra en la action bar de cada jugador al acercarse
+# (un holograma compartido no puede mostrar datos distintos por jugador).
+holograms:
+  default:
+    enabled: true
+    height: 2.7
+    lines:
+      - "&b✦ %name% &b✦"
+      - "%stars%"
+      - "&7Rareza: %rarity%"
+      - "&7Llave necesaria: &f%key%"
+      - "&7Recompensas: &f%rewards%"
+      - "&eClic derecho: abrir &8| &eClic izquierdo: ver contenido"
+      - "&8SQUACKS STUDIO"

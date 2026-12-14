@@ -1,0 +1,229 @@
+# rewards.yml - Recompensas por crate.
+# Formato simple (editable a mano): material, amount, name, lore, enchants.
+# Las recompensas creadas desde el menu GUI se guardan en el campo "item" (item completo serializado).
+#   weight       : peso relativo. La probabilidad real = peso / suma de pesos de la crate.
+#   rarity       : COMMON | UNCOMMON | RARE | EPIC | LEGENDARY | MYTHIC
+#   give-item    : false = solo ejecuta comandos (el item se usa como icono en menus)
+#   commands     : comandos de consola; %player% = jugador
+#   message      : mensaje opcional al ganar
+#   broadcast    : true/false para forzar o evitar el anuncio global (por defecto segun rareza)
+rewards:
+  comun:
+    r1:
+      material: IRON_INGOT
+      amount: 16
+      weight: 30
+      rarity: COMMON
+    r2:
+      material: BREAD
+      amount: 32
+      weight: 30
+      rarity: COMMON
+    r3:
+      material: GOLD_INGOT
+      amount: 8
+      weight: 20
+      rarity: UNCOMMON
+    r4:
+      material: EXPERIENCE_BOTTLE
+      amount: 16
+      weight: 12
+      rarity: UNCOMMON
+    r5:
+      material: DIAMOND
+      amount: 3
+      weight: 6
+      rarity: RARE
+    r6:
+      material: ENCHANTED_GOLDEN_APPLE
+      amount: 1
+      weight: 2
+      rarity: EPIC
+  elite:
+    r1:
+      material: DIAMOND
+      amount: 8
+      weight: 30
+      rarity: UNCOMMON
+    r2:
+      material: GOLDEN_APPLE
+      amount: 8
+      weight: 25
+      rarity: UNCOMMON
+    r3:
+      material: DIAMOND_SWORD
+      amount: 1
+      name: "&b&lEspada Élite"
+      lore: ["&7Forjada por SQUACKS STUDIO"]
+      enchants: { sharpness: 4, unbreaking: 3 }
+      weight: 15
+      rarity: RARE
+    r4:
+      material: NETHERITE_INGOT
+      amount: 2
+      weight: 10
+      rarity: EPIC
+    r5:
+      material: EXPERIENCE_BOTTLE
+      amount: 1
+      give-item: false
+      commands: ["xp add %player% 30 levels"]
+      name: "&a&l+30 Niveles"
+      lore: ["&7Recibes 30 niveles de experiencia"]
+      weight: 12
+      rarity: RARE
+    r6:
+      material: ELYTRA
+      amount: 1
+      name: "&5&lAlas Élite"
+      weight: 3
+      rarity: LEGENDARY
+      broadcast: true
+  legendaria:
+    r1:
+      material: DIAMOND_BLOCK
+      amount: 5
+      weight: 25
+      rarity: RARE
+    r2:
+      material: NETHERITE_INGOT
+      amount: 4
+      weight: 22
+      rarity: EPIC
+    r3:
+      material: TOTEM_OF_UNDYING
+      amount: 2
+      weight: 18
+      rarity: EPIC
+    r4:
+      material: NETHERITE_SWORD
+      amount: 1
+      name: "&6&lEspada Legendaria"
+      lore: ["&7Un arma de leyenda"]
+      enchants: { sharpness: 5, looting: 3, fire_aspect: 2, unbreaking: 3 }
+      weight: 12
+      rarity: LEGENDARY
+    r5:
+      material: NETHERITE_CHESTPLATE
+      amount: 1
+      name: "&6&lPechera Legendaria"
+      enchants: { protection: 4, unbreaking: 3, mending: 1 }
+      weight: 10
+      rarity: LEGENDARY
+    r6:
+      material: NETHER_STAR
+      amount: 2
+      weight: 8
+      rarity: LEGENDARY
+    r7:
+      material: BEACON
+      amount: 1
+      weight: 5
+      rarity: LEGENDARY
+  mitica:
+    r1:
+      material: NETHERITE_BLOCK
+      amount: 2
+      weight: 30
+      rarity: EPIC
+    r2:
+      material: ENCHANTED_GOLDEN_APPLE
+      amount: 16
+      weight: 25
+      rarity: EPIC
+    r3:
+      material: NETHERITE_SWORD
+      amount: 1
+      name: "&c&lFilo Mítico"
+      lore: ["&7Solo para elegidos"]
+      enchants: { sharpness: 5, looting: 3, sweeping_edge: 3, fire_aspect: 2, unbreaking: 3, mending: 1 }
+      weight: 18
+      rarity: LEGENDARY
+    r4:
+      material: DRAGON_EGG
+      amount: 1
+      weight: 6
+      rarity: MYTHIC
+      broadcast: true
+    r5:
+      material: NETHER_STAR
+      amount: 8
+      weight: 14
+      rarity: LEGENDARY
+    r6:
+      material: ELYTRA
+      amount: 1
+      name: "&d&lAlas Míticas"
+      enchants: { unbreaking: 3, mending: 1 }
+      weight: 7
+      rarity: MYTHIC
+      broadcast: true
+  evento:
+    r1:
+      material: FIREWORK_ROCKET
+      amount: 64
+      weight: 35
+      rarity: COMMON
+    r2:
+      material: GOLDEN_CARROT
+      amount: 32
+      weight: 25
+      rarity: UNCOMMON
+    r3:
+      material: DIAMOND
+      amount: 12
+      weight: 18
+      rarity: RARE
+    r4:
+      material: EXPERIENCE_BOTTLE
+      amount: 1
+      give-item: false
+      commands: ["xp add %player% 50 levels"]
+      name: "&d&l+50 Niveles"
+      weight: 14
+      rarity: EPIC
+    r5:
+      material: NETHERITE_INGOT
+      amount: 4
+      weight: 8
+      rarity: EPIC
+  navidad:
+    r1:
+      material: COOKIE
+      amount: 32
+      name: "&6Galletas de Navidad"
+      weight: 30
+      rarity: COMMON
+    r2:
+      material: SNOWBALL
+      amount: 16
+      weight: 20
+      rarity: COMMON
+    r3:
+      material: CAKE
+      amount: 3
+      name: "&cPastel Navideño"
+      weight: 18
+      rarity: UNCOMMON
+    r4:
+      material: DIAMOND
+      amount: 10
+      weight: 14
+      rarity: RARE
+    r5:
+      material: GOLDEN_APPLE
+      amount: 6
+      weight: 10
+      rarity: RARE
+    r6:
+      material: NETHERITE_INGOT
+      amount: 3
+      weight: 6
+      rarity: EPIC
+    r7:
+      material: TOTEM_OF_UNDYING
+      amount: 1
+      name: "&c&lTótem Navideño"
+      weight: 2
+      rarity: LEGENDARY
+      broadcast: true

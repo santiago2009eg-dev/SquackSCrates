@@ -1,0 +1,69 @@
+# sounds.yml - Sonidos. Usa claves de sonido de Minecraft con puntos (ej: entity.player.levelup)
+enabled: true
+
+sounds:
+  interact:        { sound: "block.ender_chest.open",            volume: 1.0, pitch: 1.0 }
+  key-use:         { sound: "block.iron_door.open",              volume: 1.0, pitch: 1.6 }
+  open-start:      { sound: "block.beacon.activate",             volume: 1.0, pitch: 1.2 }
+  roulette-tick:   { sound: "block.note_block.hat",              volume: 0.7, pitch: 1.5 }
+  select:          { sound: "entity.arrow.hit_player",           volume: 1.0, pitch: 1.0 }
+  reward-common:   { sound: "entity.experience_orb.pickup",      volume: 1.0, pitch: 1.0 }
+  reward-uncommon: { sound: "entity.player.levelup",             volume: 1.0, pitch: 1.2 }
+  reward-rare:     { sound: "block.enchantment_table.use",       volume: 1.0, pitch: 1.0 }
+  reward-epic:     { sound: "entity.ender_dragon.growl",         volume: 0.8, pitch: 1.2 }
+  reward-legendary: { sound: "ui.toast.challenge_complete",      volume: 1.0, pitch: 1.0 }
+  reward-mythic:   { sound: "entity.wither.spawn",               volume: 0.9, pitch: 1.3 }
+  keyall:          { sound: "entity.firework_rocket.launch",     volume: 1.0, pitch: 1.0 }
+  key-receive:     { sound: "entity.item.pickup",                volume: 1.0, pitch: 1.4 }
+  countdown:       { sound: "block.note_block.pling",            volume: 1.0, pitch: 1.0 }
+  error:           { sound: "entity.villager.no",                volume: 1.0, pitch: 1.0 }
+  gui-click:       { sound: "ui.button.click",                   volume: 0.6, pitch: 1.2 }
+
+# Lista que se ofrece en el editor de sonidos (tambien puedes escribir cualquier clave en el chat)
+available:
+  - block.note_block.pling
+  - block.note_block.bell
+  - block.note_block.chime
+  - block.note_block.harp
+  - block.note_block.hat
+  - block.note_block.bit
+  - block.note_block.xylophone
+  - block.beacon.activate
+  - block.beacon.power_select
+  - block.beacon.ambient
+  - block.enchantment_table.use
+  - block.ender_chest.open
+  - block.chest.open
+  - block.iron_door.open
+  - block.amethyst_block.chime
+  - block.amethyst_cluster.break
+  - block.respawn_anchor.charge
+  - block.respawn_anchor.set_spawn
+  - block.portal.trigger
+  - block.end_portal.spawn
+  - entity.player.levelup
+  - entity.experience_orb.pickup
+  - entity.item.pickup
+  - entity.firework_rocket.launch
+  - entity.firework_rocket.blast
+  - entity.firework_rocket.twinkle
+  - entity.lightning_bolt.thunder
+  - entity.ender_dragon.growl
+  - entity.ender_dragon.flap
+  - entity.wither.spawn
+  - entity.wither.break_block
+  - entity.generic.explode
+  - entity.villager.yes
+  - entity.villager.no
+  - entity.evoker.prepare_summon
+  - entity.warden.sonic_boom
+  - entity.arrow.hit_player
+  - item.totem.use
+  - item.trident.thunder
+  - item.trident.return
+  - ui.toast.challenge_complete
+  - ui.toast.in
+  - ui.button.click
+  - ui.cartography_table.take_result
+  - ui.loom.take_result
+  - music.disc.cat

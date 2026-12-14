@@ -1,0 +1,140 @@
+# ============================================================
+#  SquackSCrates - SquackS Studio
+#  config.yml - Configuracion general
+# ============================================================
+
+general:
+  brand: "SQUACKS STUDIO"
+  # Crate y cantidad que entrega /sq start
+  start:
+    crate: "comun"
+    amount: 1
+
+security:
+  # Secreto para firmar las llaves (HMAC). Se genera solo la primera vez.
+  # NO lo compartas: quien lo conozca podria falsificar llaves.
+  secret: ""
+  # true = cada llave es un item unico (no apilable) y se registra al usarse.
+  # false = las llaves se apilan y se validan por firma.
+  unique-keys: false
+  # Si es true, las llaves de /sq start y /sq give quedan ligadas al jugador que las recibe.
+  bind-personal-keys: false
+  # Que hacer con las llaves cuando el inventario esta lleno: pending | drop
+  inventory-full: "pending"
+  # Evita abrir la misma crate dos veces a la vez
+  lock-crate-while-opening: true
+
+limits:
+  # Maximo de particulas por tick en TODO el servidor
+  max-particles-per-tick: 1800
+  # Los efectos permanentes solo se dibujan si hay un jugador a esta distancia
+  idle-view-distance: 28
+  # Cada cuantos ticks se procesan los efectos permanentes
+  idle-period-ticks: 2
+  max-fireworks-per-reveal: 4
+
+effects:
+  potions-on-reward: true
+  fireworks: true
+  lightning: true
+  titles: true
+  bossbar: true
+
+# Integracion de red para KeyAll global (Redis, sin librerias externas)
+network:
+  enabled: false
+  server-name: "survival"
+  redis:
+    host: "127.0.0.1"
+    port: 6379
+    password: ""
+    channel: "squackscrates:keyall"
+
+holograms:
+  # AUTO = usa DecentHolograms si esta instalado, si no usa los propios
+  # BUILTIN = siempre los propios | DECENT = solo DecentHolograms
+  provider: "AUTO"
+  update-seconds: 60
+  # Muestra "Tus llaves: N" en la action bar al acercarte a la crate
+  actionbar-keys: true
+  actionbar-distance: 4.0
+
+# Rarezas. Cada una tiene color, particula, sonido y efectos propios.
+rarities:
+  COMMON:
+    name: "COMÚN"
+    color: "#B8C4D6"
+    particle: "CLOUD"
+    sound: "entity.experience_orb.pickup"
+    broadcast: false
+    firework: false
+    lightning: 0
+    potions: []
+  UNCOMMON:
+    name: "POCO COMÚN"
+    color: "#5BE37D"
+    particle: "HAPPY_VILLAGER"
+    sound: "entity.player.levelup"
+    broadcast: false
+    firework: false
+    lightning: 0
+    potions: []
+  RARE:
+    name: "RARO"
+    color: "#3FA7FF"
+    particle: "ENCHANT"
+    sound: "block.enchantment_table.use"
+    broadcast: false
+    firework: true
+    lightning: 0
+    potions: ["SPEED:100:0"]
+  EPIC:
+    name: "ÉPICO"
+    color: "#B455FF"
+    particle: "PORTAL"
+    sound: "entity.ender_dragon.growl"
+    broadcast: false
+    firework: true
+    lightning: 0
+    potions: ["GLOWING:100:0", "REGENERATION:100:1"]
+  LEGENDARY:
+    name: "LEGENDARIO"
+    color: "#FFC93C"
+    particle: "TOTEM_OF_UNDYING"
+    sound: "ui.toast.challenge_complete"
+    broadcast: true
+    firework: true
+    lightning: 1
+    potions: ["GLOWING:200:0", "REGENERATION:200:1", "SPEED:200:1"]
+  MYTHIC:
+    name: "MÍTICO"
+    color: "#FF3B6B"
+    particle: "SOUL_FIRE_FLAME"
+    sound: "entity.wither.spawn"
+    broadcast: true
+    firework: true
+    lightning: 3
+    potions: ["GLOWING:300:0", "REGENERATION:300:2", "SPEED:300:1", "NIGHT_VISION:300:0"]
+
+# Particulas que se ofrecen primero en el editor (puedes escribir cualquier otra en el chat)
+particle-favorites:
+  - END_ROD
+  - FLAME
+  - SOUL_FIRE_FLAME
+  - FIREWORK
+  - ENCHANT
+  - PORTAL
+  - HAPPY_VILLAGER
+  - HEART
+  - NOTE
+  - CLOUD
+  - SNOWFLAKE
+  - GLOW
+  - ELECTRIC_SPARK
+  - WAX_ON
+  - DRAGON_BREATH
+  - TOTEM_OF_UNDYING
+  - FLASH
+  - DUST
+  - CRIT
+  - CHERRY_LEAVES

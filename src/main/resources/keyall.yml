@@ -1,0 +1,20 @@
+# keyall.yml - Sistema KeyAll. /sq keyall usa estos valores (modificables desde /sq menu).
+keyall:
+  enabled: true
+  crate: "legendaria"
+  amount: 2
+  announcement: true
+  sound: true
+  countdown: 5
+  delivery:
+    # pending = queda pendiente hasta que libere espacio | drop = se suelta al piso
+    inventory-full: "pending"
+  messages:
+    announcement: "&b&lSQUACKS &8» &f¡KEYALL ACTIVADO! &7(%amount% llaves de %crate%&7)"
+    received: "&b&lSQUACKS &8» &fHas recibido &b%amount% &fllaves de %crate%&f."
+  # Entregas programadas automaticas
+  schedule:
+    enabled: false
+    interval-minutes: 60
+    # true = tambien lo envia a toda la network (requiere network.enabled en config.yml)
+    global: false

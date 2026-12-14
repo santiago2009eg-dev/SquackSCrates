@@ -1,0 +1,140 @@
+# crates.yml - Crates. Puedes editarlas desde /sq menu o a mano (luego /sq reload).
+# La ubicacion se establece mirando un bloque y usando /sq setcrate <crate>.
+crates:
+  comun:
+    name: "<gradient:#3AA8FF:#BDEBFF>&lSQUACKS COMÚN</gradient>"
+    description:
+      - "&7La crate basica de SQUACKS."
+      - "&7Ideal para empezar tu aventura."
+    material: CHEST
+    stars: 1
+    enabled: true
+    rarity: COMMON
+    key: comun
+    animation: roulette
+    effects:
+      rarity-effects: true
+      idle:
+        enabled: true
+        particle: END_ROD
+        style: CIRCLE
+        count: 12
+        speed: 0.0
+        radius: 0.9
+        height: 1.6
+        frequency: 4
+        color: "#7FD1FF"
+  elite:
+    name: "<gradient:#00C6FF:#0072FF>&lSQUACKS ÉLITE</gradient>"
+    description:
+      - "&7Recompensas selectas para jugadores"
+      - "&7que ya dominan el servidor."
+    material: ENDER_CHEST
+    stars: 3
+    enabled: true
+    rarity: RARE
+    key: elite
+    animation: spinner
+    effects:
+      rarity-effects: true
+      idle:
+        enabled: true
+        particle: ENCHANT
+        style: HELIX
+        count: 16
+        speed: 0.0
+        radius: 1.0
+        height: 2.2
+        frequency: 2
+        color: "#3FA7FF"
+  legendaria:
+    name: "<gradient:#FFD700:#FFF3B0>&lSQUACKS LEGENDARIA</gradient>"
+    description:
+      - "&7Una caja digna de leyendas."
+      - "&7Premios de alto valor."
+    material: BEACON
+    stars: 5
+    enabled: true
+    rarity: LEGENDARY
+    key: legendaria
+    animation: beams
+    effects:
+      rarity-effects: true
+      idle:
+        enabled: true
+        particle: FLAME
+        style: TORNADO
+        count: 20
+        speed: 0.0
+        radius: 1.2
+        height: 2.6
+        frequency: 2
+        color: "#FFC93C"
+  mitica:
+    name: "<gradient:#FF3B6B:#B455FF>&lSQUACKS MÍTICA</gradient>"
+    description:
+      - "&7La crate definitiva de SQUACKS."
+      - "&7Solo los mas afortunados la dominan."
+    material: DRAGON_EGG
+    stars: 5
+    enabled: true
+    rarity: MYTHIC
+    key: mitica
+    animation: mythic
+    effects:
+      rarity-effects: true
+      idle:
+        enabled: true
+        particle: SOUL_FIRE_FLAME
+        style: SPHERE
+        count: 28
+        speed: 0.0
+        radius: 1.1
+        height: 1.4
+        frequency: 2
+        color: "#FF3B6B"
+  evento:
+    name: "<gradient:#7B2FF7:#F107A3>&lSQUACKS EVENTO</gradient>"
+    description:
+      - "&7Disponible solo durante eventos."
+    material: SHULKER_BOX
+    stars: 4
+    enabled: true
+    rarity: EPIC
+    key: evento
+    animation: energy
+    effects:
+      rarity-effects: true
+      idle:
+        enabled: true
+        particle: PORTAL
+        style: VORTEX
+        count: 24
+        speed: 0.4
+        radius: 1.3
+        height: 1.8
+        frequency: 2
+        color: "#B455FF"
+  navidad:
+    name: "<gradient:#FF4D4D:#FFFFFF>&lSQUACKS NAVIDAD</gradient>"
+    description:
+      - "&7Regalos navideños de SQUACKS."
+      - "&7¡Felices fiestas!"
+    material: CHEST
+    stars: 4
+    enabled: true
+    rarity: EPIC
+    key: navidad
+    animation: explosion
+    effects:
+      rarity-effects: true
+      idle:
+        enabled: true
+        particle: SNOWFLAKE
+        style: RAIN
+        count: 14
+        speed: 0.0
+        radius: 1.4
+        height: 2.6
+        frequency: 3
+        color: "#FFFFFF"

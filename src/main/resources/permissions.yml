@@ -1,0 +1,26 @@
+# permissions.yml - Permiso que exige cada subcomando de /sq (puedes cambiarlos).
+# Todos los permisos son independientes (ninguno hereda de otro).
+# Un valor vacio ("") significa que cualquier jugador puede usarlo.
+commands:
+  menu: "squackscrates.admin"
+  help: ""
+  reload: "squackscrates.reload"
+  save: "squackscrates.reload"
+  create: "squackscrates.create"
+  delete: "squackscrates.delete"
+  edit: "squackscrates.edit"
+  setcrate: "squackscrates.setcrate"
+  preview: "squackscrates.preview"
+  stars: "squackscrates.stars"
+  rewards: "squackscrates.rewards"
+  hologram: "squackscrates.hologram"
+  start: "squackscrates.start"
+  give: "squackscrates.give"
+  keys: "squackscrates.keys"
+  keys-others: "squackscrates.give"
+  claim: ""
+  keyall: "squackscrates.keyall"
+
+# Permiso para abrir cada crate fisicamente (ademas de squackscrates.open)
+open: "squackscrates.open"
+skip-animation: "squackscrates.skipanimation"

@@ -1,0 +1,65 @@
+name: SquackSCrates
+version: '${project.version}'
+main: com.squacks.crates.SquackSCrates
+api-version: '1.20'
+author: SquackS Studio
+authors: [SquackS Studio]
+description: Sistema profesional de crates, llaves y recompensas - SQUACKS
+website: https://github.com/
+softdepend: [DecentHolograms]
+
+commands:
+  sq:
+    description: Comando principal de SquackSCrates
+    usage: /sq help
+    aliases: [squackscrates, sqc]
+
+permissions:
+  squackscrates.admin:
+    description: Acceso al panel administrativo (/sq menu)
+    default: op
+  squackscrates.give:
+    description: Entregar y consultar llaves de otros jugadores
+    default: op
+  squackscrates.keyall:
+    description: Usar el sistema KeyAll
+    default: op
+  squackscrates.reload:
+    description: Recargar configuraciones
+    default: op
+  squackscrates.create:
+    description: Crear crates
+    default: op
+  squackscrates.delete:
+    description: Eliminar crates
+    default: op
+  squackscrates.preview:
+    description: Ver la vista previa de una crate
+    default: true
+  squackscrates.open:
+    description: Abrir crates con una llave
+    default: true
+  squackscrates.skipanimation:
+    description: Saltar la animacion de apertura
+    default: op
+  squackscrates.stars:
+    description: Configurar las estrellas de una crate
+    default: op
+  squackscrates.rewards:
+    description: Administrar recompensas
+    default: op
+  squackscrates.start:
+    description: Recibir una llave personal con /sq start
+    default: op
+  squackscrates.keys:
+    description: Consultar tus propias llaves
+    default: true
+  squackscrates.edit:
+    description: Editar crates
+    default: op
+  squackscrates.setcrate:
+    description: Establecer la ubicacion de una crate
+    default: op
+  squackscrates.hologram:
+    description: Administrar hologramas
+    default: op

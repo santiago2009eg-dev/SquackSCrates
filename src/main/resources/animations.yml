@@ -1,0 +1,95 @@
+# animations.yml - Animaciones de apertura.
+# type: ROULETTE | SPINNER | ENERGY | ASCEND | BEAMS | EXPLOSION | SHOWCASE | MYTHIC
+# duration: ticks de la fase principal (20 ticks = 1 segundo)
+# speed: multiplicador de velocidad (1.0 normal)
+# Placeholders en titulos: %crate% %reward% %rarity% %player%
+# El premio se decide ANTES de iniciar la animacion; la animacion solo lo muestra.
+animations:
+  roulette:
+    type: ROULETTE
+    duration: 100
+    speed: 1.0
+    skippable: true
+    title: "&b&lSQUACKS"
+    subtitle: "&fAbriendo %crate%"
+    reveal-title: "%reward%"
+    reveal-subtitle: "%rarity%"
+    gui-title: "&b&lSQUACKS &8» &fRuleta"
+    particles: { enabled: true, particle: END_ROD, style: CIRCLE, count: 16, speed: 0.0, radius: 1.0, height: 1.2, frequency: 1, color: "#7FD1FF" }
+  spinner:
+    type: SPINNER
+    duration: 120
+    speed: 1.0
+    skippable: true
+    title: "&b&lSQUACKS"
+    subtitle: "&fGirando %crate%"
+    reveal-title: "%reward%"
+    reveal-subtitle: "%rarity%"
+    gui-title: "&b&lSQUACKS &8» &fSelección"
+    particles: { enabled: true, particle: ENCHANT, style: HELIX, count: 18, speed: 0.0, radius: 1.0, height: 2.0, frequency: 1, color: "#3FA7FF" }
+  energy:
+    type: ENERGY
+    duration: 90
+    speed: 1.0
+    skippable: true
+    title: "&d&lENERGÍA"
+    subtitle: "&fLa crate se esta cargando..."
+    reveal-title: "%reward%"
+    reveal-subtitle: "%rarity%"
+    gui-title: ""
+    particles: { enabled: true, particle: PORTAL, style: VORTEX, count: 30, speed: 0.3, radius: 3.0, height: 2.0, frequency: 1, color: "#B455FF" }
+  ascend:
+    type: ASCEND
+    duration: 80
+    speed: 1.0
+    skippable: true
+    title: "&b&lASCENSO"
+    subtitle: "&fLa magia se eleva..."
+    reveal-title: "%reward%"
+    reveal-subtitle: "%rarity%"
+    gui-title: ""
+    particles: { enabled: true, particle: END_ROD, style: TORNADO, count: 24, speed: 0.0, radius: 1.2, height: 3.0, frequency: 1, color: "#BDEBFF" }
+  beams:
+    type: BEAMS
+    duration: 100
+    speed: 1.0
+    skippable: true
+    title: "&e&lRAYOS DE LUZ"
+    subtitle: "&fAlgo grande viene..."
+    reveal-title: "%reward%"
+    reveal-subtitle: "%rarity%"
+    gui-title: ""
+    particles: { enabled: true, particle: END_ROD, style: BEAM, count: 14, speed: 0.0, radius: 1.8, height: 10.0, frequency: 1, color: "#FFE680" }
+  explosion:
+    type: EXPLOSION
+    duration: 70
+    speed: 1.0
+    skippable: true
+    title: "&c&l¡BOOM!"
+    subtitle: "&fPreparate..."
+    reveal-title: "%reward%"
+    reveal-subtitle: "%rarity%"
+    gui-title: ""
+    particles: { enabled: true, particle: FLAME, style: SPHERE, count: 30, speed: 0.0, radius: 2.0, height: 1.0, frequency: 1, color: "#FF6A3D" }
+  showcase:
+    type: SHOWCASE
+    duration: 40
+    speed: 1.0
+    skippable: true
+    title: "&6&lPRESENTACIÓN"
+    subtitle: "&f%crate%"
+    reveal-title: "%reward%"
+    reveal-subtitle: "%rarity%"
+    gui-title: ""
+    particles: { enabled: true, particle: GLOW, style: RINGS, count: 16, speed: 0.0, radius: 1.0, height: 2.0, frequency: 1, color: "#FFD27F" }
+  mythic:
+    type: MYTHIC
+    duration: 140
+    speed: 1.0
+    skippable: true
+    title: "&c&l✦ MÍTICO ✦"
+    subtitle: "&fEl destino decide..."
+    reveal-title: "%reward%"
+    reveal-subtitle: "%rarity%"
+    gui-title: ""
+    particles: { enabled: true, particle: SOUL_FIRE_FLAME, style: VORTEX, count: 36, speed: 0.4, radius: 3.5, height: 3.0, frequency: 1, color: "#FF3B6B" }
